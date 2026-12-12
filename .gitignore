@@ -1,0 +1,15 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Generated experiment files
+logs/
+runs/
+outputs/
+tmp/
+# Local credentials
+.env
+.env.*
+!.env.example

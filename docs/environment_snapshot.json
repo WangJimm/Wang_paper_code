@@ -1,0 +1,22 @@
+{
+  "captured_date": "2026-12-12",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:42:21) [MSC v.1916 64 bit (AMD64)]",
+  "python_executable_used": "python (installation path omitted)",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.3.1",
+    "torch-geometric": "2.6.1",
+    "numpy": "2.0.1",
+    "matplotlib": "3.11.1",
+    "eclipse-sumo": "1.24.0",
+    "traci": "1.24.0",
+    "sumolib": "1.24.0",
+    "tensorboard": "2.21.0",
+    "tqdm": "4.70.0"
+  },
+  "torch_version": "2.3.1",
+  "torch_cuda_runtime": "12.1",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 2060",
+  "scope": "Observed working environment, not a guarantee for different GPU/driver combinations."
+}
